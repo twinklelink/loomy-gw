@@ -1,0 +1,15 @@
+# 构建产物
+build/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# 本地配置与凭据（绝不能提交）
+local.properties
+accounts.json
+*.session
+secret.key
+
+# 签名产物
+*.idsig
